@@ -3,7 +3,6 @@
 Created a single stage RISC-V Cpu design with separate testbenches , then combined it to create a GPU to run PONG game in simulation.
 
 ## Features
-- 5-stage pipeline: Fetch, Decode, Execute, Memory, Writeback
 - Instructions supported: subset of RV32I
 - Separate testbenches for the modules
 - Pong running in simulation
